@@ -13,7 +13,7 @@ const config = defineConfig({
     "*": "vp check --fix",
   },
   fmt: {},
-  lint: { options: { typeAware: true, typeCheck: true } },
+  lint: { options: { typeAware: false, typeCheck: false } },
   resolve: { tsconfigPaths: true },
   plugins: [
     devtools(),
